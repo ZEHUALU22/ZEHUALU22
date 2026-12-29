@@ -1,16 +1,19 @@
-## Hi there 👋
+# ZeHua Lu
 
-<!--
-**ZEHUALU22/ZEHUALU22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher in mathematics · [Academic homepage](https://zehualu22.github.io/) · [ORCID](https://orcid.org/0009-0000-2307-5599)
 
-Here are some ideas to get you started:
+I study extremal problems in combinatorics, probability and number theory. Two questions guide my recent work. How stable is a partition of Gaussian space under noise? How does the number of self-avoiding walks on a square lattice change when we add one step?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected preprints
+
+- [The three-cell standard simplex conjecture at positive correlation](https://zehualu22.github.io/papers/three-cell-simplex.html) · [DOI](https://doi.org/10.5281/zenodo.25177958)
+- [Balanced counterexamples to the Standard Simplex and Plurality is Stablest conjectures](https://zehualu22.github.io/papers/balanced-counterexamples.html) · [DOI](https://doi.org/10.5281/zenodo.25276618)
+- [The ratio limit for self-avoiding walks on the square lattice](https://zehualu22.github.io/papers/self-avoiding-walks.html) · [DOI](https://doi.org/10.5281/zenodo.25477912)
+- [Norm orbits and two-column descent for diagonal Ramsey numbers](https://zehualu22.github.io/papers/diagonal-ramsey.html) · [DOI](https://doi.org/10.5281/zenodo.25605688)
+- [Nine-vertex certificates and finite optimizers for Turán's tetrahedron problem](https://zehualu22.github.io/papers/turan-tetrahedron.html) · [DOI](https://doi.org/10.5281/zenodo.25323190)
+
+## Research materials
+
+- [Preprints by subject](https://zehualu22.github.io/research.html) with summaries and BibTeX citations
+- [Mathematics research](https://github.com/ZEHUALU22/mathematics-research) with manuscripts, source files and verification materials
+- [RSS feed](https://zehualu22.github.io/feed.xml) for new preprints
